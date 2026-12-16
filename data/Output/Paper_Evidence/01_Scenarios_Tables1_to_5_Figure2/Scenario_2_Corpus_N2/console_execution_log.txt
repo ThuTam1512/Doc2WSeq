@@ -1,0 +1,64 @@
+python.exe : D:\02_SDK_Cache\Pip\Py313_Env\Lib\site-packages\torch\jit\_script.py:1491: FutureWarning: 
+`torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+At line:22 char:5
++     & python 'd:\04_Workspace\Doc2WSeq\run_app.py' --cli --input $r.I ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (D:\02_SDK_Cache...`torch.export`.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  warnings.warn(
+✓ Loaded 1221 stopwords for language 'en' from 'custom'
+
+[Pipeline] Processing 2 documents with 20 CPU cores
+[Step 1/6] Text Preprocessing...
+  ✓ Completed: Applied cleaning and normalization
+
+[Step 2/6] Tokenization...
+  ✓ Completed: Generated 208 tokens
+
+[Step 3/6] Lemmatization...
+  ✓ Completed: Converted tokens to root forms
+
+[Step 4/6] Stop Word Filtering...
+  ✓ Completed: Removed non-essential tokens; retained 112 tokens
+
+[Step 5/6] Vocabulary Construction & Integer Encoding...
+Vocabulary built: 88 unique tokens (min_freq=1)
+  ✓ Completed: Encoded to integer sequences
+
+[Step 6/6] Vectorization (BoW + TF-IDF)...
+BoW vocabulary initialised: 86 unique features
+  ✓ Completed: Generated BoW vectors
+TF-IDF vocabulary initialised: 86 unique features
+TF-IDF Calculator initialised:
+  Vocabulary size: 88
+  Total documents: 2
+  TF/IDF values computed lazily on demand
+  ✓ Completed: Generated TF-IDF vectors and formula breakdowns
+
+[Pipeline] Completed successfully
+
+[Output] Files written:
+  - bow_vectors.txt: 0.006s
+  - documents_payload.json: 0.003s
+  - run_manifest.json: 0.001s
+  - tfidf_tokens_full.txt: 0.002s
+  - tfidf_vectors.txt: 0.006s
+  - token_id_sequences.txt: 0.007s
+  - token_sequences.csv: 0.010s
+  - token_sequences.json: 0.008s
+  - token_sequences.txt: 0.005s
+
+[Summary]
+  documents=2 | vocabulary=88 | bow_features=86 | tfidf_features=86
+  lemmatization=True | stopwords_removed=True | sublinear_tf=False
+Pipeline completed. Outputs written:
+    sequences_text: D:\04_Workspace\Doc2WSeq\data\Scenario_Logs\Scenario_2_Corpus_N2\token_sequences.txt
+  sequences_numeric: D:\04_Workspace\Doc2WSeq\data\Scenario_Logs\Scenario_2_Corpus_N2\token_id_sequences.txt
+    sequences_json: D:\04_Workspace\Doc2WSeq\data\Scenario_Logs\Scenario_2_Corpus_N2\token_sequences.json
+     sequences_csv: D:\04_Workspace\Doc2WSeq\data\Scenario_Logs\Scenario_2_Corpus_N2\token_sequences.csv
+       bow_vectors: D:\04_Workspace\Doc2WSeq\data\Scenario_Logs\Scenario_2_Corpus_N2\bow_vectors.txt
+     tfidf_vectors: D:\04_Workspace\Doc2WSeq\data\Scenario_Logs\Scenario_2_Corpus_N2\tfidf_vectors.txt
+    documents_json: D:\04_Workspace\Doc2WSeq\data\Scenario_Logs\Scenario_2_Corpus_N2\documents_payload.json
+      run_manifest: D:\04_Workspace\Doc2WSeq\data\Scenario_Logs\Scenario_2_Corpus_N2\run_manifest.json
+    tfidf_original: D:\04_Workspace\Doc2WSeq\data\Scenario_Logs\Scenario_2_Corpus_N2\tfidf_tokens_full.txt

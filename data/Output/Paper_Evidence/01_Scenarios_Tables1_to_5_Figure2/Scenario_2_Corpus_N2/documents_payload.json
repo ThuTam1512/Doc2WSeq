@@ -1,0 +1,716 @@
+{
+  "version": 1,
+  "generated_at": 1796141298.400719,
+  "tf_formula": "Term Frequency",
+  "idf_formula": "Inverse Document Frequency Smooth",
+  "documents": [
+    {
+      "doc_index": 0,
+      "document": "Document #1 (doc1)",
+      "document_id": "A",
+      "filename": "doc1",
+      "original_text": "Commuters stuck in traffic on the Leesburg Pike in Northern Virginia are just a few hundred yards away from an even bigger jam, one that stretches around the world.\nThis is a traffic jam of bits and bytes, digital data travelling through one of the main arteries of the global Internet.\nWith thousands of new users signing on every day, the Internet's data routes are brimming with traffic and some predict the imminent demise of the net due to overcrowding.\n\"Demand for the Internet is outstripping supply,\" said Mark Luker, programme director of the National Science Foundation's network infrastructure project.\n",
+      "preprocessed_text": "Commuters stuck in traffic on the Leesburg Pike in Northern Virginia are just a few hundred yards away from an even bigger jam one that stretches around the world This is a traffic jam of bits and bytes digital data travelling through one of the main arteries of the global Internet With thousands of new users signing on every day the Internet's data routes are brimming with traffic and some predict the imminent demise of the net due to overcrowding Demand for the Internet is outstripping supply said Mark Luker programme director of the National Science Foundation's network infrastructure project",
+      "after_tokenize": "Commuters stuck in traffic on the Leesburg Pike in Northern Virginia are just a few hundred yards away from an even bigger jam one that stretches around the world This is a traffic jam of bits and bytes digital data travelling through one of the main arteries of the global Internet With thousands of new users signing on every day the Internet 's data routes are brimming with traffic and some predict the imminent demise of the net due to overcrowding Demand for the Internet is outstripping supply said Mark Luker programme director of the National Science Foundation 's network infrastructure project",
+      "after_lemma": "commuter stick in traffic on the leesburg pike in northern virginia be just a few hundred yard away from a even big jam one that stretch around the world this be a traffic jam of bit and byte digital data travel through one of the main artery of the global internet with thousand of new user sign on every day the internet data route be brim with traffic and some predict the imminent demise of the net due to overcrowd demand for the internet be outstrip supply say mark luker programme director of the national science foundation network infrastructure project",
+      "after_stopword": "commuter stick traffic leesburg pike northern virginia yard big jam stretch world traffic jam bit byte digital data travel artery global internet thousand new user sign day internet data route brim traffic predict imminent demise net due overcrowd demand internet outstrip supply mark luker programme director national science foundation network infrastructure project",
+      "token_id_list": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        4,
+        11,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        21,
+        17,
+        27,
+        28,
+        4,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        21,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47
+      ],
+      "token_id_string": "2 3 4 5 6 7 8 9 10 11 12 13 4 11 14 15 16 17 18 19 20 21 22 23 24 25 26 21 17 27 28 4 29 30 31 32 33 34 35 21 36 37 38 39 40 41 42 43 44 45 46 47",
+      "tfidf": [
+        {
+          "token": "commuter",
+          "token_id": 2,
+          "tfidf": 0.019231,
+          "tfidf_l2": 0.126451
+        },
+        {
+          "token": "stick",
+          "token_id": 3,
+          "tfidf": 0.019231,
+          "tfidf_l2": 0.126451
+        },
+        {
+          "token": "traffic",
+          "token_id": 4,
+          "tfidf": 0.057692,
+          "tfidf_l2": 0.379352
+        },
+        {
+          "token": "leesburg",
+          "token_id": 5,
+          "tfidf": 0.019231,
+          "tfidf_l2": 0.126451
+        },
+        {
+          "token": "pike",
+          "token_id": 6,
+          "tfidf": 0.019231,
+          "tfidf_l2": 0.126451
+        },
+        {
+          "token": "northern",
+          "token_id": 7,
+          "tfidf": 0.015844,
+          "tfidf_l2": 0.104184
+        },
+        {
+          "token": "virginia",
+          "token_id": 8,
+          "tfidf": 0.015844,
+          "tfidf_l2": 0.104184
+        },
+        {
+          "token": "yard",
+          "token_id": 9,
+          "tfidf": 0.019231,
+          "tfidf_l2": 0.126451
+        },
+        {
+          "token": "big",
+          "token_id": 10,
+          "tfidf": 0.019231,
+          "tfidf_l2": 0.126451
+        },
+        {
+          "token": "jam",
+          "token_id": 11,
+          "tfidf": 0.038462,
+          "tfidf_l2": 0.252901
+        },
+        {
+          "token": "stretch",
+          "token_id": 12,
+          "tfidf": 0.019231,
+          "tfidf_l2": 0.126451
+        },
+        {
+          "token": "world",
+          "token_id": 13,
+          "tfidf": 0.019231,
+          "tfidf_l2": 0.126451
+        },
+        {
+          "token": "bit",
+          "token_id": 14,
+          "tfidf": 0.019231,
+          "tfidf_l2": 0.126451
+        },
+        {
+          "token": "byte",
+          "token_id": 15,
+          "tfidf": 0.015844,
+          "tfidf_l2": 0.104184
+        },
+        {
+          "token": "digital",
+          "token_id": 16,
+          "tfidf": 0.019231,
+          "tfidf_l2": 0.126451
+        },
+        {
+          "token": "data",
+          "token_id": 17,
+          "tfidf": 0.031689,
+          "tfidf_l2": 0.208368
+        },
+        {
+          "token": "travel",
+          "token_id": 18,
+          "tfidf": 0.015844,
+          "tfidf_l2": 0.104184
+        },
+        {
+          "token": "artery",
+          "token_id": 19,
+          "tfidf": 0.019231,
+          "tfidf_l2": 0.126451
+        },
+        {
+          "token": "global",
+          "token_id": 20,
+          "tfidf": 0.019231,
+          "tfidf_l2": 0.126451
+        },
+        {
+          "token": "internet",
+          "token_id": 21,
+          "tfidf": 0.047533,
+          "tfidf_l2": 0.312551
+        },
+        {
+          "token": "thousand",
+          "token_id": 22,
+          "tfidf": 0.019231,
+          "tfidf_l2": 0.126451
+        },
+        {
+          "token": "new",
+          "token_id": 23,
+          "tfidf": 0.019231,
+          "tfidf_l2": 0.126451
+        },
+        {
+          "token": "user",
+          "token_id": 24,
+          "tfidf": 0.019231,
+          "tfidf_l2": 0.126451
+        },
+        {
+          "token": "sign",
+          "token_id": 25,
+          "tfidf": 0.019231,
+          "tfidf_l2": 0.126451
+        },
+        {
+          "token": "day",
+          "token_id": 26,
+          "tfidf": 0.019231,
+          "tfidf_l2": 0.126451
+        },
+        {
+          "token": "route",
+          "token_id": 27,
+          "tfidf": 0.019231,
+          "tfidf_l2": 0.126451
+        },
+        {
+          "token": "brim",
+          "token_id": 28,
+          "tfidf": 0.019231,
+          "tfidf_l2": 0.126451
+        },
+        {
+          "token": "predict",
+          "token_id": 29,
+          "tfidf": 0.019231,
+          "tfidf_l2": 0.126451
+        },
+        {
+          "token": "imminent",
+          "token_id": 30,
+          "tfidf": 0.019231,
+          "tfidf_l2": 0.126451
+        },
+        {
+          "token": "demise",
+          "token_id": 31,
+          "tfidf": 0.019231,
+          "tfidf_l2": 0.126451
+        },
+        {
+          "token": "net",
+          "token_id": 32,
+          "tfidf": 0.019231,
+          "tfidf_l2": 0.126451
+        },
+        {
+          "token": "due",
+          "token_id": 33,
+          "tfidf": 0.019231,
+          "tfidf_l2": 0.126451
+        },
+        {
+          "token": "overcrowd",
+          "token_id": 34,
+          "tfidf": 0.019231,
+          "tfidf_l2": 0.126451
+        },
+        {
+          "token": "demand",
+          "token_id": 35,
+          "tfidf": 0.019231,
+          "tfidf_l2": 0.126451
+        },
+        {
+          "token": "outstrip",
+          "token_id": 36,
+          "tfidf": 0.019231,
+          "tfidf_l2": 0.126451
+        },
+        {
+          "token": "supply",
+          "token_id": 37,
+          "tfidf": 0.019231,
+          "tfidf_l2": 0.126451
+        },
+        {
+          "token": "mark",
+          "token_id": 38,
+          "tfidf": 0.019231,
+          "tfidf_l2": 0.126451
+        },
+        {
+          "token": "luker",
+          "token_id": 39,
+          "tfidf": 0.019231,
+          "tfidf_l2": 0.126451
+        },
+        {
+          "token": "programme",
+          "token_id": 40,
+          "tfidf": 0.019231,
+          "tfidf_l2": 0.126451
+        },
+        {
+          "token": "director",
+          "token_id": 41,
+          "tfidf": 0.019231,
+          "tfidf_l2": 0.126451
+        },
+        {
+          "token": "national",
+          "token_id": 42,
+          "tfidf": 0.019231,
+          "tfidf_l2": 0.126451
+        },
+        {
+          "token": "science",
+          "token_id": 43,
+          "tfidf": 0.019231,
+          "tfidf_l2": 0.126451
+        },
+        {
+          "token": "foundation",
+          "token_id": 44,
+          "tfidf": 0.019231,
+          "tfidf_l2": 0.126451
+        },
+        {
+          "token": "network",
+          "token_id": 45,
+          "tfidf": 0.019231,
+          "tfidf_l2": 0.126451
+        },
+        {
+          "token": "infrastructure",
+          "token_id": 46,
+          "tfidf": 0.019231,
+          "tfidf_l2": 0.126451
+        },
+        {
+          "token": "project",
+          "token_id": 47,
+          "tfidf": 0.019231,
+          "tfidf_l2": 0.126451
+        }
+      ],
+      "tf_formula": "Term Frequency",
+      "idf_formula": "Inverse Document Frequency Smooth",
+      "tfidf_value_modes": [
+        "Raw TF-IDF",
+        "L2-normalized TF-IDF"
+      ]
+    },
+    {
+      "doc_index": 1,
+      "document": "Document #2 (doc2)",
+      "document_id": "B",
+      "filename": "doc2",
+      "original_text": "But work is under way to provide more capacity through technical solutions and ways are being explored to ration the Internet by price, through fees based on the speed and quantity of data.\nThe facility in Northern Virginia is a computer interchange, called Mae East, where 46 major and minor Internet service providers come together to exchange data travelling across the Internet.\nBUSIEST PUBLIC EXCHANGE POINT ON THE INTERNET, FIRM SAYS\nMFS Communications Inc, which runs Mae East and its California counterpart Mae West, describes it as \"the busiest public exchange point on the Internet.\" Peak loads run as high as 53 million bytes per second.",
+      "preprocessed_text": "But work is under way to provide more capacity through technical solutions and ways are being explored to ration the Internet by price through fees based on the speed and quantity of data The facility in Northern Virginia is a computer interchange called Mae East where 46 major and minor Internet service providers come together to exchange data travelling across the Internet BUSIEST PUBLIC EXCHANGE POINT ON THE INTERNET FIRM SAYS MFS Communications Inc which runs Mae East and its California counterpart Mae West describes it as the busiest public exchange point on the Internet Peak loads run as high as 53 million bytes per second",
+      "after_tokenize": "But work is under way to provide more capacity through technical solutions and ways are being explored to ration the Internet by price through fees based on the speed and quantity of data The facility in Northern Virginia is a computer interchange called Mae East where 46 major and minor Internet service providers come together to exchange data travelling across the Internet BUSIEST PUBLIC EXCHANGE POINT ON THE INTERNET FIRM SAYS MFS Communications Inc which runs Mae East and its California counterpart Mae West describes it as the busiest public exchange point on the Internet Peak loads run as high as 53 million bytes per second",
+      "after_lemma": "but work be under way to provide more capacity through technical solution and way be be explore to ration the internet by price through fee base on the speed and quantity of data the facility in northern virginia be a computer interchange call mae east where 46 major and minor internet service provider come together to exchange data travel across the internet busiest public exchange point on the internet firm says mfs communication inc which run mae east and its california counterpart mae west describe it as the busiest public exchange point on the internet peak load run as high as 53 million byte per second",
+      "after_stopword": "work capacity technical solution explore ration internet price fee base speed quantity data facility northern virginia computer interchange call mae east 46 major minor internet service provider exchange data travel internet busiest public exchange point internet firm mfs communication inc run mae east california counterpart mae west describe busiest public exchange point internet peak load run high 53 million byte",
+      "token_id_list": [
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        21,
+        54,
+        55,
+        56,
+        57,
+        58,
+        17,
+        59,
+        7,
+        8,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        21,
+        68,
+        69,
+        70,
+        17,
+        18,
+        21,
+        71,
+        72,
+        70,
+        73,
+        21,
+        74,
+        75,
+        76,
+        77,
+        78,
+        63,
+        64,
+        79,
+        80,
+        63,
+        81,
+        82,
+        71,
+        72,
+        70,
+        73,
+        21,
+        83,
+        84,
+        78,
+        85,
+        86,
+        87,
+        15
+      ],
+      "token_id_string": "48 49 50 51 52 53 21 54 55 56 57 58 17 59 7 8 60 61 62 63 64 65 66 67 21 68 69 70 17 18 21 71 72 70 73 21 74 75 76 77 78 63 64 79 80 63 81 82 71 72 70 73 21 83 84 78 85 86 87 15",
+      "tfidf": [
+        {
+          "token": "northern",
+          "token_id": 7,
+          "tfidf": 0.013732,
+          "tfidf_l2": 0.085252
+        },
+        {
+          "token": "virginia",
+          "token_id": 8,
+          "tfidf": 0.013732,
+          "tfidf_l2": 0.085252
+        },
+        {
+          "token": "byte",
+          "token_id": 15,
+          "tfidf": 0.013732,
+          "tfidf_l2": 0.085252
+        },
+        {
+          "token": "data",
+          "token_id": 17,
+          "tfidf": 0.027464,
+          "tfidf_l2": 0.170503
+        },
+        {
+          "token": "travel",
+          "token_id": 18,
+          "tfidf": 0.013732,
+          "tfidf_l2": 0.085252
+        },
+        {
+          "token": "internet",
+          "token_id": 21,
+          "tfidf": 0.068659,
+          "tfidf_l2": 0.426258
+        },
+        {
+          "token": "work",
+          "token_id": 48,
+          "tfidf": 0.016667,
+          "tfidf_l2": 0.103472
+        },
+        {
+          "token": "capacity",
+          "token_id": 49,
+          "tfidf": 0.016667,
+          "tfidf_l2": 0.103472
+        },
+        {
+          "token": "technical",
+          "token_id": 50,
+          "tfidf": 0.016667,
+          "tfidf_l2": 0.103472
+        },
+        {
+          "token": "solution",
+          "token_id": 51,
+          "tfidf": 0.016667,
+          "tfidf_l2": 0.103472
+        },
+        {
+          "token": "explore",
+          "token_id": 52,
+          "tfidf": 0.016667,
+          "tfidf_l2": 0.103472
+        },
+        {
+          "token": "ration",
+          "token_id": 53,
+          "tfidf": 0.016667,
+          "tfidf_l2": 0.103472
+        },
+        {
+          "token": "price",
+          "token_id": 54,
+          "tfidf": 0.016667,
+          "tfidf_l2": 0.103472
+        },
+        {
+          "token": "fee",
+          "token_id": 55,
+          "tfidf": 0.016667,
+          "tfidf_l2": 0.103472
+        },
+        {
+          "token": "base",
+          "token_id": 56,
+          "tfidf": 0.016667,
+          "tfidf_l2": 0.103472
+        },
+        {
+          "token": "speed",
+          "token_id": 57,
+          "tfidf": 0.016667,
+          "tfidf_l2": 0.103472
+        },
+        {
+          "token": "quantity",
+          "token_id": 58,
+          "tfidf": 0.016667,
+          "tfidf_l2": 0.103472
+        },
+        {
+          "token": "facility",
+          "token_id": 59,
+          "tfidf": 0.016667,
+          "tfidf_l2": 0.103472
+        },
+        {
+          "token": "computer",
+          "token_id": 60,
+          "tfidf": 0.016667,
+          "tfidf_l2": 0.103472
+        },
+        {
+          "token": "interchange",
+          "token_id": 61,
+          "tfidf": 0.016667,
+          "tfidf_l2": 0.103472
+        },
+        {
+          "token": "call",
+          "token_id": 62,
+          "tfidf": 0.016667,
+          "tfidf_l2": 0.103472
+        },
+        {
+          "token": "mae",
+          "token_id": 63,
+          "tfidf": 0.05,
+          "tfidf_l2": 0.310417
+        },
+        {
+          "token": "east",
+          "token_id": 64,
+          "tfidf": 0.033333,
+          "tfidf_l2": 0.206944
+        },
+        {
+          "token": "46",
+          "token_id": 65,
+          "tfidf": 0.016667,
+          "tfidf_l2": 0.103472
+        },
+        {
+          "token": "major",
+          "token_id": 66,
+          "tfidf": 0.016667,
+          "tfidf_l2": 0.103472
+        },
+        {
+          "token": "minor",
+          "token_id": 67,
+          "tfidf": 0.016667,
+          "tfidf_l2": 0.103472
+        },
+        {
+          "token": "service",
+          "token_id": 68,
+          "tfidf": 0.016667,
+          "tfidf_l2": 0.103472
+        },
+        {
+          "token": "provider",
+          "token_id": 69,
+          "tfidf": 0.016667,
+          "tfidf_l2": 0.103472
+        },
+        {
+          "token": "exchange",
+          "token_id": 70,
+          "tfidf": 0.05,
+          "tfidf_l2": 0.310417
+        },
+        {
+          "token": "busiest",
+          "token_id": 71,
+          "tfidf": 0.033333,
+          "tfidf_l2": 0.206944
+        },
+        {
+          "token": "public",
+          "token_id": 72,
+          "tfidf": 0.033333,
+          "tfidf_l2": 0.206944
+        },
+        {
+          "token": "point",
+          "token_id": 73,
+          "tfidf": 0.033333,
+          "tfidf_l2": 0.206944
+        },
+        {
+          "token": "firm",
+          "token_id": 74,
+          "tfidf": 0.016667,
+          "tfidf_l2": 0.103472
+        },
+        {
+          "token": "mfs",
+          "token_id": 75,
+          "tfidf": 0.016667,
+          "tfidf_l2": 0.103472
+        },
+        {
+          "token": "communication",
+          "token_id": 76,
+          "tfidf": 0.016667,
+          "tfidf_l2": 0.103472
+        },
+        {
+          "token": "inc",
+          "token_id": 77,
+          "tfidf": 0.016667,
+          "tfidf_l2": 0.103472
+        },
+        {
+          "token": "run",
+          "token_id": 78,
+          "tfidf": 0.033333,
+          "tfidf_l2": 0.206944
+        },
+        {
+          "token": "california",
+          "token_id": 79,
+          "tfidf": 0.016667,
+          "tfidf_l2": 0.103472
+        },
+        {
+          "token": "counterpart",
+          "token_id": 80,
+          "tfidf": 0.016667,
+          "tfidf_l2": 0.103472
+        },
+        {
+          "token": "west",
+          "token_id": 81,
+          "tfidf": 0.016667,
+          "tfidf_l2": 0.103472
+        },
+        {
+          "token": "describe",
+          "token_id": 82,
+          "tfidf": 0.016667,
+          "tfidf_l2": 0.103472
+        },
+        {
+          "token": "peak",
+          "token_id": 83,
+          "tfidf": 0.016667,
+          "tfidf_l2": 0.103472
+        },
+        {
+          "token": "load",
+          "token_id": 84,
+          "tfidf": 0.016667,
+          "tfidf_l2": 0.103472
+        },
+        {
+          "token": "high",
+          "token_id": 85,
+          "tfidf": 0.016667,
+          "tfidf_l2": 0.103472
+        },
+        {
+          "token": "53",
+          "token_id": 86,
+          "tfidf": 0.016667,
+          "tfidf_l2": 0.103472
+        },
+        {
+          "token": "million",
+          "token_id": 87,
+          "tfidf": 0.016667,
+          "tfidf_l2": 0.103472
+        }
+      ],
+      "tf_formula": "Term Frequency",
+      "idf_formula": "Inverse Document Frequency Smooth",
+      "tfidf_value_modes": [
+        "Raw TF-IDF",
+        "L2-normalized TF-IDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+=== BAG-OF-WORDS VECTORS ===
+
+B	<work:1.000000> <capacity:1.000000> <technical:1.000000> <solution:1.000000> <explore:1.000000> <ration:1.000000> <internet:5.000000> <price:1.000000> <fee:1.000000> <base:1.000000> <speed:1.000000> <quantity:1.000000> <data:2.000000> <facility:1.000000> <northern:1.000000> <virginia:1.000000> <computer:1.000000> <interchange:1.000000> <call:1.000000> <mae:3.000000> <east:2.000000> <46:1.000000> <major:1.000000> <minor:1.000000> <service:1.000000> <provider:1.000000> <exchange:3.000000> <travel:1.000000> <busiest:2.000000> <public:2.000000> <point:2.000000> <firm:1.000000> <mfs:1.000000> <communication:1.000000> <inc:1.000000> <run:2.000000> <california:1.000000> <counterpart:1.000000> <west:1.000000> <describe:1.000000> <peak:1.000000> <load:1.000000> <high:1.000000> <53:1.000000> <million:1.000000> <byte:1.000000>
+
+================================================================================

@@ -1,0 +1,17 @@
+{
+  "gui_calculation_time_text": "56.14s",
+  "gui_system_status_text": "Completed (58s)",
+  "wall_elapsed_sec": 59.57299090000015,
+  "timings": {
+    "step_preprocessing": 3.5194056000000273,
+    "step_tokenization": 1.9560822999992524,
+    "step_lemmatization": 33.310047299999496,
+    "step_stop_word_filtering": 0.24600850000024366,
+    "step_vocabulary_encoding": 0.5950109999994311,
+    "step_bow_vectorization": 0.14423330000136048,
+    "step_tfidf_vectorization": 0.3997839000003296,
+    "step_sequence_packaging": 0.9764930000001186
+  },
+  "vocab_size": 39428,
+  "documents": 5000
+}

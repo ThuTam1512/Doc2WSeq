@@ -1,0 +1,12 @@
+=== TF-IDF TOKEN OUTPUT ===
+
+--- Document 1 ---
+Document Name: doc1
+Document Label: A
+Token Count: 52
+Tokens:
+<commuter> <stick> <traffic> <leesburg> <pike> <northern> <virginia> <yard> <big> <jam> <stretch> <world> <traffic> <jam> <bit> <byte> <digital> <data> <travel> <artery> <global> <internet> <thousand> <new> <user> <sign> <day> <internet> <data> <route> <brim> <traffic>
+<predict> <imminent> <demise> <net> <due> <overcrowd> <demand> <internet> <outstrip> <supply> <mark> <luker> <programme> <director> <national> <science> <foundation> <network> <infrastructure> <project>
+
+================================================================================
+

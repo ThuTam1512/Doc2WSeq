@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "generated_at_utc": "2026-12-02T00:16:36.700291+07:00",
+  "generated_timezone": "SE Asia Standard Time",
+  "formulas": {
+    "tf": "f(t,d) / Σf(t',d)",
+    "idf": "log10(N / (n(t)+1)) + 1",
+    "tf_name": "Term Frequency",
+    "idf_name": "Inverse Document Frequency Smooth"
+  },
+  "corpus": {
+    "documents": 5000,
+    "vocabulary_size": 39428,
+    "bow_features": 39426,
+    "tfidf_features": 39426
+  },
+  "configuration": {
+    "lowercase": true,
+    "remove_html": true,
+    "remove_urls": true,
+    "remove_emails": true,
+    "remove_punctuation": true,
+    "remove_stop_words": true,
+    "stopword_language": "en",
+    "stopword_source": "custom",
+    "use_lemmatization": true,
+    "min_token_length": 1,
+    "min_frequency": 1,
+    "binary_bow": false,
+    "sublinear_tf": false,
+    "emit_tfidf_original": true,
+    "enable_spellcheck": false,
+    "spellcheck_max_edit_distance": 1,
+    "spellcheck_min_token_length": 4
+  },
+  "timings": {
+    "pipeline_steps": {
+      "step_preprocessing": 3.5194056000000273,
+      "step_tokenization": 1.9560822999992524,
+      "step_lemmatization": 33.310047299999496,
+      "step_stop_word_filtering": 0.24600850000024366,
+      "step_vocabulary_encoding": 0.5950109999994311,
+      "step_bow_vectorization": 0.14423330000136048,
+      "step_tfidf_vectorization": 0.3997839000003296,
+      "step_sequence_packaging": 0.9764930000001186
+    },
+    "output_write_seconds": {
+      "token_sequences.json": 0.16182239999943704,
+      "token_id_sequences.txt": 3.186244999998962,
+      "tfidf_tokens_full.txt": 0.24394039999970119,
+      "token_sequences.csv": 3.3887023999996018,
+      "token_sequences.txt": 4.071451599998909,
+      "bow_vectors.txt": 4.217487699999765,
+      "tfidf_vectors.txt": 5.774046800001088,
+      "documents_payload.json": 10.472538899999563
+    }
+  }
+}

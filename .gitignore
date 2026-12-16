@@ -1,0 +1,35 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments & temporary scratch dirs
+.venv/
+venv/
+env/
+tmp/
+build/
+dist/
+
+# Binaries & GitHub Release staging assets (upload via GitHub Releases UI, not Git tree)
+*.exe
+*.class
+release/
+benchmarks/wprefixspan/bin/
+
+# Large locally-regenerated pipeline outputs (>50 MB)
+data/Output/documents_payload.json
+data/Output/tfidf_vectors.txt
+data/Output/bow_vectors.txt
+data/Output/tfidf_tokens_full.txt
+data/Output/token_id_sequences.txt
+data/Output/token_sequences.*
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

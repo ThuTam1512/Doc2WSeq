@@ -1,0 +1,302 @@
+{
+  "input_mode": "fullpos_no_dedup_6dec_mean_l2",
+  "determinism_3of3": true,
+  "weighted_total_patterns": 57820,
+  "weighted_repeating_patterns": 27652,
+  "weighted_non_repeating_patterns": 30168,
+  "weighted_max_length": 14,
+  "weighted_len_counts": {
+    "1": 695,
+    "2": 9115,
+    "3": 18822,
+    "4": 16749,
+    "5": 7005,
+    "6": 1719,
+    "7": 1169,
+    "8": 1024,
+    "9": 729,
+    "10": 461,
+    "11": 238,
+    "12": 79,
+    "13": 14,
+    "14": 1
+  },
+  "unweighted_total_patterns": 62695,
+  "unweighted_repeating_patterns": 30044,
+  "unweighted_non_repeating_patterns": 32651,
+  "pruned_patterns": 5892,
+  "promoted_patterns": 1017,
+  "filtered_low_salience_patterns": 4875,
+  "cdb_w": "336.009789",
+  "sha256_prefixes": {
+    "db_fullpos.txt": "8fdf7e96",
+    "w_L2_txt_mean.txt": "1c0213d8",
+    "patterns_0.05.txt": "68fac942",
+    "patterns_unweighted_0.05.txt": "fc0fb040"
+  },
+  "top10_len2_table10": [
+    {
+      "ids": [
+        271,
+        271
+      ],
+      "tokens": [
+        "year",
+        "year"
+      ],
+      "ws": 0.546318,
+      "support": 2785,
+      "unweighted_ws": 0.557
+    },
+    {
+      "ids": [
+        12,
+        12
+      ],
+      "tokens": [
+        "company",
+        "company"
+      ],
+      "ws": 0.472475,
+      "support": 2341,
+      "unweighted_ws": 0.4682
+    },
+    {
+      "ids": [
+        12,
+        271
+      ],
+      "tokens": [
+        "company",
+        "year"
+      ],
+      "ws": 0.424959,
+      "support": 2137,
+      "unweighted_ws": 0.4274
+    },
+    {
+      "ids": [
+        414,
+        414
+      ],
+      "tokens": [
+        "percent",
+        "percent"
+      ],
+      "ws": 0.414441,
+      "support": 2115,
+      "unweighted_ws": 0.423
+    },
+    {
+      "ids": [
+        271,
+        12
+      ],
+      "tokens": [
+        "year",
+        "company"
+      ],
+      "ws": 0.41162,
+      "support": 2077,
+      "unweighted_ws": 0.4154
+    },
+    {
+      "ids": [
+        414,
+        271
+      ],
+      "tokens": [
+        "percent",
+        "year"
+      ],
+      "ws": 0.407158,
+      "support": 2087,
+      "unweighted_ws": 0.4174
+    },
+    {
+      "ids": [
+        271,
+        414
+      ],
+      "tokens": [
+        "year",
+        "percent"
+      ],
+      "ws": 0.398469,
+      "support": 2052,
+      "unweighted_ws": 0.4104
+    },
+    {
+      "ids": [
+        42,
+        42
+      ],
+      "tokens": [
+        "million",
+        "million"
+      ],
+      "ws": 0.394144,
+      "support": 1977,
+      "unweighted_ws": 0.3954
+    },
+    {
+      "ids": [
+        42,
+        271
+      ],
+      "tokens": [
+        "million",
+        "year"
+      ],
+      "ws": 0.388061,
+      "support": 1954,
+      "unweighted_ws": 0.3908
+    },
+    {
+      "ids": [
+        271,
+        42
+      ],
+      "tokens": [
+        "year",
+        "million"
+      ],
+      "ws": 0.369307,
+      "support": 1866,
+      "unweighted_ws": 0.3732
+    }
+  ],
+  "top10_len2_nonrep": [
+    {
+      "ids": [
+        12,
+        271
+      ],
+      "tokens": [
+        "company",
+        "year"
+      ],
+      "ws": 0.424959,
+      "support": 2137,
+      "unweighted_ws": 0.4274
+    },
+    {
+      "ids": [
+        271,
+        12
+      ],
+      "tokens": [
+        "year",
+        "company"
+      ],
+      "ws": 0.41162,
+      "support": 2077,
+      "unweighted_ws": 0.4154
+    },
+    {
+      "ids": [
+        414,
+        271
+      ],
+      "tokens": [
+        "percent",
+        "year"
+      ],
+      "ws": 0.407158,
+      "support": 2087,
+      "unweighted_ws": 0.4174
+    },
+    {
+      "ids": [
+        271,
+        414
+      ],
+      "tokens": [
+        "year",
+        "percent"
+      ],
+      "ws": 0.398469,
+      "support": 2052,
+      "unweighted_ws": 0.4104
+    },
+    {
+      "ids": [
+        42,
+        271
+      ],
+      "tokens": [
+        "million",
+        "year"
+      ],
+      "ws": 0.388061,
+      "support": 1954,
+      "unweighted_ws": 0.3908
+    },
+    {
+      "ids": [
+        271,
+        42
+      ],
+      "tokens": [
+        "year",
+        "million"
+      ],
+      "ws": 0.369307,
+      "support": 1866,
+      "unweighted_ws": 0.3732
+    },
+    {
+      "ids": [
+        6,
+        271
+      ],
+      "tokens": [
+        "new",
+        "year"
+      ],
+      "ws": 0.367619,
+      "support": 1863,
+      "unweighted_ws": 0.3726
+    },
+    {
+      "ids": [
+        271,
+        6
+      ],
+      "tokens": [
+        "year",
+        "new"
+      ],
+      "ws": 0.360128,
+      "support": 1836,
+      "unweighted_ws": 0.3672
+    },
+    {
+      "ids": [
+        12,
+        414
+      ],
+      "tokens": [
+        "company",
+        "percent"
+      ],
+      "ws": 0.356995,
+      "support": 1792,
+      "unweighted_ws": 0.3584
+    },
+    {
+      "ids": [
+        414,
+        12
+      ],
+      "tokens": [
+        "percent",
+        "company"
+      ],
+      "ws": 0.348072,
+      "support": 1752,
+      "unweighted_ws": 0.3504
+    }
+  ],
+  "java_recheck": null
+}

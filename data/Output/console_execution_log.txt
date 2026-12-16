@@ -1,0 +1,64 @@
+python.exe : D:\02_SDK_Cache\Pip\Py313_Env\Lib\site-packages\torch\jit\_script.py:1491: FutureWarning: 
+`torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+At line:3 char:1
++ & python 'd:\04_Workspace\Doc2WSeq\run_app.py' --cli --input 'd:\04_W ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (D:\02_SDK_Cache...`torch.export`.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  warnings.warn(
+✓ Loaded 1221 stopwords for language 'en' from 'custom'
+
+[Pipeline] Processing 5000 documents with 20 CPU cores
+[Step 1/6] Text Preprocessing...
+  ✓ Completed: Applied cleaning and normalization
+
+[Step 2/6] Tokenization...
+  ✓ Completed: Generated 2585829 tokens
+
+[Step 3/6] Lemmatization...
+  ✓ Completed: Converted tokens to root forms
+
+[Step 4/6] Stop Word Filtering...
+  ✓ Completed: Removed non-essential tokens; retained 1330825 tokens
+
+[Step 5/6] Vocabulary Construction & Integer Encoding...
+Vocabulary built: 39428 unique tokens (min_freq=1)
+  ✓ Completed: Encoded to integer sequences
+
+[Step 6/6] Vectorization (BoW + TF-IDF)...
+BoW vocabulary initialised: 39426 unique features
+  ✓ Completed: Generated BoW vectors
+TF-IDF vocabulary initialised: 39426 unique features
+TF-IDF Calculator initialised:
+  Vocabulary size: 39428
+  Total documents: 5000
+  TF/IDF values computed lazily on demand
+  ✓ Completed: Generated TF-IDF vectors and formula breakdowns
+
+[Pipeline] Completed successfully
+
+[Output] Files written:
+  - bow_vectors.txt: 4.234s
+  - documents_payload.json: 10.189s
+  - run_manifest.json: 0.001s
+  - tfidf_tokens_full.txt: 0.196s
+  - tfidf_vectors.txt: 5.629s
+  - token_id_sequences.txt: 3.242s
+  - token_sequences.csv: 3.816s
+  - token_sequences.json: 0.172s
+  - token_sequences.txt: 4.109s
+
+[Summary]
+  documents=5000 | vocabulary=39428 | bow_features=39426 | tfidf_features=39426
+  lemmatization=True | stopwords_removed=True | sublinear_tf=False
+Pipeline completed. Outputs written:
+    sequences_text: D:\04_Workspace\Doc2WSeq\data\Output\token_sequences.txt
+  sequences_numeric: D:\04_Workspace\Doc2WSeq\data\Output\token_id_sequences.txt
+    sequences_json: D:\04_Workspace\Doc2WSeq\data\Output\token_sequences.json
+     sequences_csv: D:\04_Workspace\Doc2WSeq\data\Output\token_sequences.csv
+       bow_vectors: D:\04_Workspace\Doc2WSeq\data\Output\bow_vectors.txt
+     tfidf_vectors: D:\04_Workspace\Doc2WSeq\data\Output\tfidf_vectors.txt
+    documents_json: D:\04_Workspace\Doc2WSeq\data\Output\documents_payload.json
+      run_manifest: D:\04_Workspace\Doc2WSeq\data\Output\run_manifest.json
+    tfidf_original: D:\04_Workspace\Doc2WSeq\data\Output\tfidf_tokens_full.txt

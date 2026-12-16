@@ -1,0 +1,50 @@
+{
+  "checks": [
+    {
+      "check": "Scenario1_Doc1_counts",
+      "passed": true,
+      "detail": "len=52, uniq=46"
+    },
+    {
+      "check": "Scenario1_Doc2_counts",
+      "passed": true,
+      "detail": "len=60, uniq=46"
+    },
+    {
+      "check": "Table1_Doc1_commuter_traffic",
+      "passed": true,
+      "detail": "commuter=(0.019231, 0.69897, 0.013442, 0.121268), traffic=(0.057692, 0.69897, 0.040325, 0.363803)"
+    },
+    {
+      "check": "Table4_S2_Doc1_internet_traffic",
+      "passed": true,
+      "detail": "S2 Doc1 internet=(0.057692, 0.823909, 0.047533, 0.312551), traffic=(0.057692, 1.0, 0.057692, 0.379352)"
+    },
+    {
+      "check": "Table5c_L2_shifts",
+      "passed": true,
+      "detail": "S1->S2 L2 verified"
+    },
+    {
+      "check": "Table6_100x_S1_S4",
+      "passed": true,
+      "detail": "100x GENTLE S1-S4 exact match"
+    },
+    {
+      "check": "SevenCorpora_ranges",
+      "passed": true,
+      "detail": "trf=11.2-40.5x, stanza=8.3-36.3x, jaccard=92.23-95.69%, vred=9.15-16.64%"
+    },
+    {
+      "check": "Reuter5k_Output_SHA256",
+      "passed": true,
+      "detail": "docs=5000, sha=43cdba192a65c932,dd35f172567b0048,32a4c1205b3e6c95"
+    },
+    {
+      "check": "Reuter5k_GUI_and_3Runs_Tables7_to_10",
+      "passed": true,
+      "detail": "gui=56.14s, det=True, pat=12 -1 271 -1 #SUP: 0 #WS: 0.286184"
+    }
+  ],
+  "all_passed": true
+}

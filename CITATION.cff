@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use Doc2WSeq in your research, please cite this repository (replace placeholder author/DOI fields once the Zenodo release DOI is minted)."
+title: "Doc2WSeq: A Reproducible Document-to-Weighted-Sequence Framework for Weighted Sequential Pattern Mining"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/ThuTam1512/Doc2WSeq"
+authors:
+  - name: "Doc2WSeq Authors"
+    email: "tam2542862006@hutech.edu.vn"
+keywords:
+  - weighted sequential pattern mining
+  - text preprocessing
+  - tf-idf
+  - reproducible nlp
+  - lemmatisation

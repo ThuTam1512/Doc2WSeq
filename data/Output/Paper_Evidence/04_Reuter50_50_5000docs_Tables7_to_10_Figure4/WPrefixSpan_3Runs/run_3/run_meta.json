@@ -1,0 +1,334 @@
+{
+  "run": 3,
+  "exec_seconds": 65.86796529999992,
+  "corpus": {
+    "documents": 5000,
+    "vocabulary_size": 39428,
+    "bow_features": 39426,
+    "tfidf_features": 39426
+  },
+  "timings": {
+    "pipeline_steps": {
+      "step_preprocessing": 3.366855200001737,
+      "step_tokenization": 1.9504050999967149,
+      "step_lemmatization": 58.741829899998265,
+      "step_stop_word_filtering": 0.2065638999993098,
+      "step_vocabulary_encoding": 0.5581214999983786,
+      "step_bow_vectorization": 0.17094759999599773,
+      "step_tfidf_vectorization": 0.3476241000025766,
+      "step_sequence_packaging": 0.20146869999734918
+    },
+    "output_write_seconds": {
+      "token_sequences.json": 0.1651471999939531,
+      "token_id_sequences.txt": 3.5645342000061646,
+      "tfidf_tokens_full.txt": 0.22456379999493947,
+      "token_sequences.txt": 3.9276362000018707,
+      "token_sequences.csv": 4.125560899999982,
+      "bow_vectors.txt": 4.3724019000001135,
+      "tfidf_vectors.txt": 5.8329954000000726,
+      "documents_payload.json": 10.523297300002014
+    }
+  },
+  "export_stats": {
+    "non_empty_docs": 5000,
+    "total_positions": 1330825,
+    "unique_doc_term_pairs": 848923,
+    "active_vocab": 39426
+  },
+  "canonical_stats": {
+    "doc_count": 5000,
+    "non_empty_weighted_sequences": 5000,
+    "total_token_positions": 1330825,
+    "dedup_pairs": 848923,
+    "active_vocab_size": 39426,
+    "documents_canonical_sha256": "818d353a25060e4e3b244fc5bc6673be818b93e6d87ae9ab1625729f842312cd",
+    "vocab_mapping_sha256": "a787d11e2137ea4c69f543340ca3f3fdf7b1a3bc840ee9f9b045aaf94c87b83a"
+  },
+  "file_sha256": {
+    "token_id_sequences.txt": "43cdba192a65c9322dae85b34a5a772cf9e5982b6f49cc64e955da10d5ad349e",
+    "tfidf_vectors.txt": "dd35f172567b004816dbb7797b05c650288f63dd3f593e0a3b262d8da956ff69",
+    "bow_vectors.txt": "32a4c120be099064bae678c1f9a53d9759118c78193c39981b4f2e694ff09e91",
+    "token_sequences.txt": "5669094a9234990f79f6b87363573b71565c75e115c535ca7f733f69846f1010",
+    "token_sequences.csv": "5a812b06d03945a415decf7d92abb8853e0114a59b4f90745090ddebe95dfa91",
+    "token_sequences.json": "d58701fb8721889f4f4769a9700540173c83eb3fdbab5e9a47bcfd839aa24276",
+    "tfidf_tokens_full.txt": "0088697fbe66f5aa47b2e5cfe00c5e0ec55d3c98552cbf02b7fd82f2e00b99df",
+    "w_L2_txt_mean.txt": "1c0213d86c4513ed1d267fe7a6b5bef7e0ecc5837c710f4688c7b6ade9b54357",
+    "patterns_0.05.txt": "68fac94261f51d18f2b46d67aafdfb81d54a8163c19e9912ff26df7da58b2ccb",
+    "db_fullpos.txt": "8fdf7e96e68520cb9c62e8125aac94e0f2694446de08416dcf8a4ea72cc81ec7"
+  },
+  "java_info": {
+    "cdb_w_str": "336.009789",
+    "runtime_ms": 11749,
+    "java_patterns": 57820,
+    "peak_ram_mb": 121.06
+  },
+  "pattern_summary": {
+    "total_patterns": 57820,
+    "repeating_patterns": 27652,
+    "non_repeating_patterns": 30168,
+    "max_length": 14,
+    "len_counts": {
+      "1": 695,
+      "2": 9115,
+      "3": 18822,
+      "4": 16749,
+      "5": 7005,
+      "6": 1719,
+      "7": 1169,
+      "8": 1024,
+      "9": 729,
+      "10": 461,
+      "11": 238,
+      "12": 79,
+      "13": 14,
+      "14": 1
+    },
+    "canonical_sha256": "c7fd0f88f18ffdbc9ed4ffe8e46d010468c4a79979e2a056b956da0278fd374c",
+    "raw_sha256": "68fac94261f51d18f2b46d67aafdfb81d54a8163c19e9912ff26df7da58b2ccb",
+    "top_len2": [
+      {
+        "ids": [
+          271,
+          271
+        ],
+        "tokens": [
+          "year",
+          "year"
+        ],
+        "ws": 0.546318,
+        "support": 2785
+      },
+      {
+        "ids": [
+          12,
+          12
+        ],
+        "tokens": [
+          "company",
+          "company"
+        ],
+        "ws": 0.472475,
+        "support": 2341
+      },
+      {
+        "ids": [
+          12,
+          271
+        ],
+        "tokens": [
+          "company",
+          "year"
+        ],
+        "ws": 0.424959,
+        "support": 2137
+      },
+      {
+        "ids": [
+          414,
+          414
+        ],
+        "tokens": [
+          "percent",
+          "percent"
+        ],
+        "ws": 0.414441,
+        "support": 2115
+      },
+      {
+        "ids": [
+          271,
+          12
+        ],
+        "tokens": [
+          "year",
+          "company"
+        ],
+        "ws": 0.41162,
+        "support": 2077
+      },
+      {
+        "ids": [
+          414,
+          271
+        ],
+        "tokens": [
+          "percent",
+          "year"
+        ],
+        "ws": 0.407158,
+        "support": 2087
+      },
+      {
+        "ids": [
+          271,
+          414
+        ],
+        "tokens": [
+          "year",
+          "percent"
+        ],
+        "ws": 0.398469,
+        "support": 2052
+      },
+      {
+        "ids": [
+          42,
+          42
+        ],
+        "tokens": [
+          "million",
+          "million"
+        ],
+        "ws": 0.394144,
+        "support": 1977
+      },
+      {
+        "ids": [
+          42,
+          271
+        ],
+        "tokens": [
+          "million",
+          "year"
+        ],
+        "ws": 0.388061,
+        "support": 1954
+      },
+      {
+        "ids": [
+          271,
+          42
+        ],
+        "tokens": [
+          "year",
+          "million"
+        ],
+        "ws": 0.369307,
+        "support": 1866
+      }
+    ],
+    "top_len2_nonrep": [
+      {
+        "ids": [
+          12,
+          271
+        ],
+        "tokens": [
+          "company",
+          "year"
+        ],
+        "ws": 0.424959,
+        "support": 2137
+      },
+      {
+        "ids": [
+          271,
+          12
+        ],
+        "tokens": [
+          "year",
+          "company"
+        ],
+        "ws": 0.41162,
+        "support": 2077
+      },
+      {
+        "ids": [
+          414,
+          271
+        ],
+        "tokens": [
+          "percent",
+          "year"
+        ],
+        "ws": 0.407158,
+        "support": 2087
+      },
+      {
+        "ids": [
+          271,
+          414
+        ],
+        "tokens": [
+          "year",
+          "percent"
+        ],
+        "ws": 0.398469,
+        "support": 2052
+      },
+      {
+        "ids": [
+          42,
+          271
+        ],
+        "tokens": [
+          "million",
+          "year"
+        ],
+        "ws": 0.388061,
+        "support": 1954
+      },
+      {
+        "ids": [
+          271,
+          42
+        ],
+        "tokens": [
+          "year",
+          "million"
+        ],
+        "ws": 0.369307,
+        "support": 1866
+      },
+      {
+        "ids": [
+          6,
+          271
+        ],
+        "tokens": [
+          "new",
+          "year"
+        ],
+        "ws": 0.367619,
+        "support": 1863
+      },
+      {
+        "ids": [
+          271,
+          6
+        ],
+        "tokens": [
+          "year",
+          "new"
+        ],
+        "ws": 0.360128,
+        "support": 1836
+      },
+      {
+        "ids": [
+          12,
+          414
+        ],
+        "tokens": [
+          "company",
+          "percent"
+        ],
+        "ws": 0.356995,
+        "support": 1792
+      },
+      {
+        "ids": [
+          414,
+          12
+        ],
+        "tokens": [
+          "percent",
+          "company"
+        ],
+        "ws": 0.348072,
+        "support": 1752
+      }
+    ]
+  },
+  "input_mode": "fullpos_no_dedup_6dec_mean_l2"
+}
